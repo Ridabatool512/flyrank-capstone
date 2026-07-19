@@ -15,6 +15,7 @@ This repository contains my capstone project for the FlyRank AI Engineering Inte
 - Follow Conventional Commits
 - Build an AI-powered project
 
+
 ## Author
 
 Rida Batool
