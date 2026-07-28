@@ -1,0 +1,52 @@
+.disclosure {
+  border: 1px solid var(--border, #e5e4e7);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.disclosure-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 12px 16px;
+  background: var(--code-bg, #f4f3ec);
+  border: none;
+  font: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-h, #08060d);
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.disclosure-button:hover {
+  background: var(--social-bg, rgba(244, 243, 236, 0.5));
+}
+
+.disclosure-button:focus-visible {
+  outline: 2px solid var(--accent, #aa3bff);
+  outline-offset: -2px;
+}
+
+.disclosure-indicator {
+  width: 12px;
+  font-size: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s;
+  flex-shrink: 0;
+}
+
+.disclosure-panel {
+  padding: 12px 16px;
+  color: var(--text, #6b6375);
+  line-height: 1.6;
+}
+
+.disclosure-panel[hidden] {
+  display: none;
+}
+

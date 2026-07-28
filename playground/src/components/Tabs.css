@@ -1,0 +1,51 @@
+.tabs {
+  width: 100%;
+}
+
+.tablist {
+  display: flex;
+  gap: 0;
+  border-bottom: 2px solid var(--border, #e5e4e7);
+  margin-bottom: 12px;
+}
+
+.tab-button {
+  background: none;
+  border: none;
+  padding: 10px 20px;
+  font: inherit;
+  font-size: 15px;
+  cursor: pointer;
+  color: var(--text, #6b6375);
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+  transition: color 0.15s, border-color 0.15s;
+  position: relative;
+}
+
+.tab-button:hover {
+  color: var(--text-h, #08060d);
+}
+
+.tab-button--active {
+  color: var(--accent, #aa3bff);
+  border-bottom-color: var(--accent, #aa3bff);
+  font-weight: 500;
+}
+
+.tab-button:focus-visible {
+  outline: 2px solid var(--accent, #aa3bff);
+  outline-offset: -2px;
+  border-radius: 4px;
+}
+
+.tabpanel {
+  padding: 12px 0;
+  color: var(--text, #6b6375);
+  line-height: 1.6;
+}
+
+.tabpanel[hidden] {
+  display: none;
+}
+
